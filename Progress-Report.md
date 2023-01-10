@@ -24,6 +24,9 @@
         * [ ] Repeat
         * [ ] Starting DT decided by speed, perception, some algorithm  
             while equipment weight can modify the DT gain from actions, light gear lowers DT gain
+    * [ ] Damage calculation concepts
+        * [ ] Pistol, Base Damage 5, Damage Range 2 (Final damage random 3-7)
+        * [ ] Plus Skill calculation added to base, Weapons skill for all, Perception for ranged, Strength for melee
     * [ ] Equipment for armour
     * [ ] Actions in combat based on held items with certain properties
         * [ ] e.g. Pistol, has `combat` property
