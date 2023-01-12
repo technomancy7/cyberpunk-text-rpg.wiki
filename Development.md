@@ -3,7 +3,7 @@
 This code is written as if it's contained within the Main state class, so `self` always refers to that.
 
 ## Events
-How to do certain things. `self` refers to the Main state object.
+How to do certain things.
 ```py
 # Events
 def event_fn(self, **data):
@@ -13,6 +13,7 @@ def event_fn(self, **data):
 self.set_event(obj, "event_type", "event_name")
 self.events["event_name"] = self.event_fn
 
+# source and message are optional keywords. Any optional keywords passed to trigger_event will be passed to the event itself.
 self.trigger_event(obj, "event_type", source=obj, message="This event was triggered as a test!")
 
 ## Teleporters
