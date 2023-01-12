@@ -45,6 +45,8 @@ def com_screen(main):
 
 def use_com(**args):
     self.new_status_screen(com_screen, closable=True)
+self.global_functions["use_com"] = use_com
+
 ```
 
 # Custom world support
