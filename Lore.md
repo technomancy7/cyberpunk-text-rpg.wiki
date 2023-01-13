@@ -8,7 +8,7 @@ Male or female replicant
 #### Kara
 
 Female human  
-weapons specialist
+Weapons specialist
 
 #### Markus
 
@@ -16,11 +16,14 @@ Male human
 Infiltration specialist  
  
 
-#### Name tbd
+#### Jackson
 
 Male hybrid who rebelled after a malfunction allowed him to see through the Elysian Field illusion temporarily, and he realised how decrepit and deceptive the system's world really is.  
 Tech, hacking specialist   
  
+#### Barkeep
+Name TBD
+Owns the main bar that the resistance meet at, and is de facto leader of the resistance movement.
 
 ### Types
 
@@ -73,6 +76,12 @@ Consists of various butchered together parts, due to self-repair mechanisms malf
 
 ### Zones
 
+#### Residential
+Area where the citizens of the city reside.
+
+#### Corporate
+Where most of the businesses and management are held.
+
 #### Slums 
 
 Outer areas of the city, where pure humans live who didn't want to be a part of Elysium.
@@ -83,4 +92,13 @@ Nickname for the digital world Elysium created that connects the entire city. Hu
 
 #### Tantalus Tower
 
-The central structure of the city, which holds the Elysium Core. Was originally the headquarters of the Tantalus Corporation, which created Elysium, before Elysium disbanded the corporation and took over the building entirely, converting it in to the central factory and control centre of it's operations.
+The central structure of the city, which holds the Elysium Core. Was originally the headquarters of the Tantalus Corporation, which created Elysium, before Elysium disbanded the corporation and took over the building entirely, converting it in to the central factory and control center of it's operations. Now it is a labyrinthine tower that Elysium has reconstructed specifically to protect itself, making the interior hostile and complex to deter people reaching the core. The outer walls are protected by force-fields and drones, and the perimeter grounds are patrolled by bots and turrets.
+
+##### Central Factory
+The base of the tower, where machines are created and maintained.
+
+##### Reactor
+The source of power for the city, guarded inside the Tower.
+
+##### The Throne
+The core of Elysium, a highly protected and secretive location. Rumours suggest is shifts between multiple floors of the tower, constantly keeping itself hidden. Nobody truly knows how to access it, or even find it.
